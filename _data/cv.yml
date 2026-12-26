@@ -1,25 +1,17 @@
 cv:
-  name: Lyra Bartholomew
-  headline:
-  location: Lincoln, UK
+  name: Lyra Bartholomew 
   email: bartsmach@icloud.com
-  photo:
-  phone:
-  website: https://moonlitlyra.github.io
-  social_networks:
-    - network: LinkedIn
-      username: lyra-bartholomew-330b77374
-    - network: GitHub
-      username: moonlitlyra
-  custom_connections: []
+  location: Lincoln, UK
+  image: ""
+  summary: I am a student at The University of Lincoln with research interests in Machine Learning, AI, Computer Vision, and Agri-Tech. Currently in the third year of my undergrad studying Mathematics & Computer Science and looking to pursue a Masters at Lincoln in September 2027. My personal goals are to help advance sustainability and human wellbeing using the tools provided by the new wave of advancements in ML and robotics.
+
+  address:
+    city: Lincoln
+    postalCode: UK
+    countryCode: GB
+
   sections:
-    professional_profile:
-      - Third year student at The University of Lincoln with research interests
-        in Machine Learning, AI, and Data Analysis. Keen to contribute to local
-        community projects. High attention to detail and ability to weigh
-        multiple sources of information. Enjoys solving puzzles and working with
-        data. Able to follow rigorous workflow ensuring project accuracy.
-    education:
+    Education:
       - institution: University of Lincoln
         area: Mathematics & Computer Science
         degree: BSc (Hons)
@@ -30,6 +22,7 @@ cv:
         summary:
         highlights:
           - "Predicted Classification: First Class Honours"
+
       - institution: Wolsey Hall Oxford
         area: Computer Science (A*), Maths (A), Physics (A)
         degree: A-Levels
@@ -39,7 +32,8 @@ cv:
         location:
         summary:
         highlights: []
-    experience:
+
+    Experience:
       - company: Lincoln Award Employer Project
         position: Student Researcher
         date:
@@ -56,6 +50,7 @@ cv:
             project alongside university studies.  "
           - Completed formal training in Project Planning, Conflict Management,
             and Presenting with Impact.
+
       - company: Community Speed Watch
         position: Data Entry Clerk
         date:
@@ -69,6 +64,7 @@ cv:
             when processing raw datasets.
           - Maintained high concentration and efficiency during complex,
             repetitive data-handling tasks.
+
       - company: Shaliquinn's Schematics
         position: Level Designer
         date:
@@ -83,6 +79,7 @@ cv:
             maintain product quality prior to release.
           - Worked under structured review processes and incorporated feedback
             to improve outputs.
+
       - company: D&K News
         position: Delivery Agent
         start_date: 2019-11
@@ -93,14 +90,18 @@ cv:
             in all weather conditions.
           - Adapted to short term changes in working pattern and covered for
             other delivery agents where necessary.
-    skills:
-      - label: Languages
-        details: Python, C#
-      - label: Web & Database
-        details: HTML, CSS, JavaScript, FastAPI, MySQL
-      - label: Data & Mathematics
-        details: Data pre-processing, probability & statistics
-      - label: AI & Research
-        details: AI ethics, AI concepts, statistical machine learning
-    certifications:
-      - bullet: "Microsoft Certified: Azure Fundamentals (2026)"
+
+    Skills:
+      - name: Languages
+        keywords: Python, C#
+      - name: Web & Database
+        keywords: HTML, CSS, JavaScript, FastAPI, MySQL
+      - name: Data & Mathematics
+        keywords: Data pre-processing, probability & statistics
+      - name: AI & Research
+        keywords: AI ethics, AI concepts, statistical machine learning
+        
+    Certificates:
+      - name: Azure Fundamentals
+        date: 2026-06-01
+        issuer: Microsoft
