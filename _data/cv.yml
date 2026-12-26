@@ -10,13 +10,6 @@ cv:
     - network: LinkedIn
       username: lyra-bartholomew-330b77374
 
-  address:
-    street: ""
-    city: Lincoln
-    region: ""
-    postalCode: ""
-    countryCode: UK
-
   sections:
     Education:
       - institution: University of Lincoln
