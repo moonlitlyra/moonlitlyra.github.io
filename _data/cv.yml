@@ -2,13 +2,6 @@ cv:
   name: Lyra Bartholomew 
   email: bartsmach@icloud.com
   location: Lincoln, UK
-  image: ""
-  summary: I am a student at The University of Lincoln with research interests in Machine Learning, AI, Computer Vision, and Agri-Tech. Currently in the third year of my undergrad studying Mathematics & Computer Science and looking to pursue a Masters at Lincoln in September 2027. My personal goals are to help advance sustainability and human wellbeing using the tools provided by the new wave of advancements in ML and robotics.
-
-  address:
-    city: Lincoln
-    postalCode: UK
-    countryCode: GB
 
   sections:
     Education:
