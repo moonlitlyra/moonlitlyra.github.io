@@ -1,74 +1,106 @@
 cv:
   name: Lyra Bartholomew
-  label: Student
-  email: bartsmach@icloud.com
+  headline:
   location: Lincoln, UK
-  image: ""
-  summary: A student and sustainability enthuasist studying Mathematics & Computer Science at the University of Lincoln
-
+  email: bartsmach@icloud.com
+  photo:
+  phone:
+  website: https://moonlitlyra.github.io
   social_networks:
     - network: LinkedIn
       username: lyra-bartholomew-330b77374
-
+    - network: GitHub
+      username: moonlitlyra
+  custom_connections: []
   sections:
-    Education:
+    professional_profile:
+      - Third year student at The University of Lincoln with research interests
+        in Machine Learning, AI, and Data Analysis. Keen to contribute to local
+        community projects. High attention to detail and ability to weigh
+        multiple sources of information. Enjoys solving puzzles and working with
+        data. Able to follow rigorous workflow ensuring project accuracy.
+    education:
       - institution: University of Lincoln
-        location: Lincoln, UK
-        url: https://www.lincoln.ac.uk/
         area: Mathematics & Computer Science
-        studyType: BSc (Hons)
-        start_date: 2024
-        end_date: 2027
-        score: ""
-        courses: ""
-
-    Experience:
+        degree: BSc (Hons)
+        date:
+        start_date: "2024"
+        end_date: "2027"
+        location: Lincoln, UK
+        summary:
+        highlights:
+          - "Predicted Classification: First Class Honours"
+      - institution: Wolsey Hall Oxford
+        area: Computer Science (A*), Maths (A), Physics (A)
+        degree: A-Levels
+        date:
+        start_date: "2022"
+        end_date: "2024"
+        location:
+        summary:
+        highlights: []
+    experience:
       - company: Lincoln Award Employer Project
-        position: Student Researcher (part-time)
-        location: Lincoln, UK
-        start_date: 2 June 2025
-        end_date: 14 July 2025
-        summary: Conducted research and contributed written findings and recommendations to strategy report on customer service presented to HMRC.
-        highlights:
-          - Collaborated within a multidisciplinary team of six students to deliver project objectives under fixed deadlines.
-          - Completed formal training in Project Planning, Conflict Management, and Presenting with Impact.
-
-      - company: Shaliquinn's Schematics
-        position: Level Designer (Remote)
+        position: Student Researcher
+        date:
+        start_date: 2025-06-02
+        end_date: 2025-07-14
         location: Remote
-        start_date: June 2019
-        end_date: June 2021
-        summary: Designed interactive digital products within a remote team environment.
-        hightlights:
-          - Conducted Quality Assurance (QA) testing to identify issues and maintain product quality prior to release.
-          - Worked under structured review processes and incorporated feedback to improve outputs.        
-
-      - company: D&K News
-        position: Newspaper Delivery Agent (part-time)
-        location: Lincoln, UK
-        start_date: 28 October 2019
-        end_date: 28 September 2020
-
-
-    Volunteer:
-      - company: Community Speed Watch
-        position: Volunteer (part-time)
-        location: Lincoln, UK
-        start_date: 1 November 2021
-        end_date: 25 April 2022
-        summary: Processed raw data for the Lincolnshire Road Safety Partnership.
+        summary:
         highlights:
-          - Maintained high levels of data accuracy and formatting consistency when processing raw datasets.
-
-    Skills:
-      - name: Python
-        level: Intermediate
-
-    Languages:
-      - name: English
-        summary: "Native speaker"
-
-    Certificates:
-      - name: Microsoft Azure Fundamentals
-        date: 2026-06-01
-        issuer: Microsoft
+          - Conducted research and contributed written findings and
+            recommendations for a strategy report presented to HMRC.
+          - Collaborated within a multidisciplinary team of six students to
+            deliver project objectives under fixed deadlines.
+          - "Managed time efficiently, dedicating 6 hours per week to the
+            project alongside university studies.  "
+          - Completed formal training in Project Planning, Conflict Management,
+            and Presenting with Impact.
+      - company: Community Speed Watch
+        position: Data Entry Clerk
+        date:
+        start_date: 2021-11-01
+        end_date: 2022-04-25
+        location: Remote
+        summary: Temporary volunteer position
+        highlights:
+          - Processed raw data for the Lincolnshire Road Safety Partnership.
+          - Maintained high levels of data accuracy and formatting consistency
+            when processing raw datasets.
+          - Maintained high concentration and efficiency during complex,
+            repetitive data-handling tasks.
+      - company: Shaliquinn's Schematics
+        position: Level Designer
+        date:
+        start_date: 2019-09
+        end_date: 2020-10
+        location: Remote
+        summary:
+        highlights:
+          - Designed interactive digital products within a remote team
+            environment that sold over 1000 copies.
+          - Conducted Quality Assurance (QA) testing to identify issues and
+            maintain product quality prior to release.
+          - Worked under structured review processes and incorporated feedback
+            to improve outputs.
+      - company: D&K News
+        position: Delivery Agent
+        start_date: 2019-11
+        end_date: 2020-09
+        location: Lincoln, UK
+        highlights:
+          - Demonstrated strict reliability and punctuality over a 1-year period
+            in all weather conditions.
+          - Adapted to short term changes in working pattern and covered for
+            other delivery agents where necessary.
+    skills:
+      - label: Languages
+        details: Python, C#
+      - label: Web & Database
+        details: HTML, CSS, JavaScript, FastAPI, MySQL
+      - label: Data & Mathematics
+        details: Data pre-processing, probability & statistics
+      - label: AI & Research
+        details: AI ethics, AI concepts, statistical machine learning
+    certifications:
+      - bullet: "Microsoft Certified: Azure Fundamentals (2026)"
